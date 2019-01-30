@@ -1,3 +1,9 @@
 # Screen shots
 
-![](images/XamFormsMqttUwpDemo.JPG)
+Throw me a bone here! Can I use relative paths? ``![[images/XamFormsMqttUwpDemo.JPG]]``
+
+## Mqtt View page
+![](https://github.com/jhalbrecht/XamarinFormsMqttSample/blob/master/images/XamFormsMqttUwpDemo.JPG)
+
+
+
