@@ -20,3 +20,4 @@ There are or will be RSN demons of mosquitto_pub and MQTT.fx
 
 [Arbitrary Link Text](https://github.com/jhalbrecht/XamarinFormsMqttSample/wiki/Resources#resources)
 
+[[==Resources==|Resources]]
