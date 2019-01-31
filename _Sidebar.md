@@ -1,3 +1,4 @@
+* [[Home]]
 * [[ScreenShots]]
 * [[Resources]]
 * [[Testing]]
