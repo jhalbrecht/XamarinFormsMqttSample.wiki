@@ -1,2 +1,2 @@
 * [[Purpose]]
-* [[wiki/ScreenShots]]
+* [[ScreenShots]]
