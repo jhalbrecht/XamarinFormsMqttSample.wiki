@@ -1,1 +1,2 @@
-This is a sidebar.
+* [[Purpose]]
+* [[wiki/ScreenShots]]
