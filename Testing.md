@@ -14,4 +14,4 @@ I'm trying to get a uniform mosquitto_pub to work. Still researching. Meanwhile 
 #### CentOS
 ``mosquitto_pub -h redacted.org -t xamtest -m "Date; `date` hello World" -p 8883 --cafile /etc/ssl/certs/ca-bundle.trust.crt  --insecure -d``
 
-mosquitto_pub -h redacted.org -t xamtest -m "Date; `date` hello World" -p 8883 --cafile /etc/ssl/certs/ca-bundle.trust.crt 
+``mosquitto_pub -h redacted.org -t xamtest -m "Date; `date` hello World" -p 8883 --cafile /etc/ssl/certs/ca-bundle.trust.crt``
