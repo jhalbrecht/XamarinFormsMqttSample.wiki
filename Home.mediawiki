@@ -1,7 +1,5 @@
 =XamarinForms Mqtt Sample=
 
-_Wow! I'm not getting how to link to other wiki pages..._
-
 __TOC__
 
 ==Purpose==
