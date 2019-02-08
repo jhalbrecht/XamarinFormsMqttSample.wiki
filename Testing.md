@@ -1,5 +1,8 @@
 # Testing
 
+## Public mqtt broker
+* test.mosquitto.org at [mosquitto.org](https://mosquitto.org/)
+
 ## Mosquitto_[pub|sub]
 
 -d debug --insecure if your hostname isn't listed in the .ca
