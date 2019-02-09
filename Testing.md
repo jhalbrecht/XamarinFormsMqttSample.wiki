@@ -5,7 +5,7 @@
 
 ## Mosquitto_[pub|sub]
 
--d debug --insecure if your hostname isn't listed in the .ca
+`-d` debug `--insecure` if your hostname isn't listed in the .ca
 ### port 1883
 ``mosquitto_pub -h 192.168.1.222  -t test -m "`date` Howdy It works!"``
 ### port 8883 TLS
