@@ -8,3 +8,6 @@
 * [test.mosquitto.org](test.mosquitto.org)
 * [iot.eclipse.org](iot.eclipse.org)
 * [mqtt/mqtt.github.io public_brokers](https://github.com/mqtt/mqtt.github.io/wiki/public_brokers) A table of some public brokers.
+## Self Signed certificates
+
+[SSL/TLS Client Certs to Secure MQTT](http://rockingdlabs.dunmire.org/exercises-experiments/ssl-client-certs-to-secure-mqtt) from rockingdlabs
