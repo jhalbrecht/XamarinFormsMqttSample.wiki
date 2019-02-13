@@ -4,6 +4,10 @@
 * [MQTT Security Fundamentals](https://rodaw.me/2SgfNhu) From HiveMQ 
 ## Clients
 * [mohaqeq version of M2Mqtt](https://github.com/mohaqeq/paho.mqtt.m2mqtt)
+### Samples
+[aws-samples/iot-dotnet-publisher-consumer](https://github.com/aws-samples/iot-dotnet-publisher-consumer)
+#### Notes
+* Convert .crt to .pem `openssl x509 -in mycert.crt -out mycert.pem -outform PEM`
 ## Servers
 * [test.mosquitto.org](test.mosquitto.org)
 * [iot.eclipse.org](iot.eclipse.org)
