@@ -3,7 +3,8 @@
 ### Security
 * [MQTT Security Fundamentals](https://rodaw.me/2SgfNhu) From HiveMQ 
 ## Clients
-* [mohaqeq version of M2Mqtt](https://github.com/mohaqeq/paho.mqtt.m2mqtt)
+* [mohaqeq fork of M2Mqtt](https://github.com/mohaqeq/paho.mqtt.m2mqtt)
+* [xamarin/mqtt](https://github.com/xamarin/mqtt)
 ### Samples
 [aws-samples/iot-dotnet-publisher-consumer](https://github.com/aws-samples/iot-dotnet-publisher-consumer)
 #### Notes
