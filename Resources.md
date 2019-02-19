@@ -6,6 +6,8 @@
 * [mohaqeq fork of M2Mqtt](https://github.com/mohaqeq/paho.mqtt.m2mqtt)
 * [xamarin/mqtt](https://github.com/xamarin/mqtt)
 * [ctacke/mqtt](https://github.com/ctacke/mqtt)
+* [chkr1011/MQTTnet](https://github.com/chkr1011/MQTTnet)
+  * [chkr1011/MQTTnet/wiki/Client](https://github.com/chkr1011/MQTTnet/wiki/Client) has some examples
 ### Samples
 [aws-samples/iot-dotnet-publisher-consumer](https://github.com/aws-samples/iot-dotnet-publisher-consumer)
 #### Notes
