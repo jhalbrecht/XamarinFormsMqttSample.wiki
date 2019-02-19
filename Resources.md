@@ -3,7 +3,7 @@
 ### Security
 * [MQTT Security Fundamentals](https://rodaw.me/2SgfNhu) From HiveMQ 
 ## Clients
-* [mohaqeq fork of M2Mqtt](https://github.com/mohaqeq/paho.mqtt.m2mqtt)
+* [mohaqeq fork of M2Mqtt](https://github.com/mohaqeq/paho.mqtt.m2mqtt) See [XamarinFormsMqttSample/MqttSample.Console/](https://github.com/jhalbrecht/XamarinFormsMqttSample/tree/master/MqttSample.Console) in this (my) repository
 * [xamarin/mqtt](https://github.com/xamarin/mqtt)
 * [ctacke/mqtt](https://github.com/ctacke/mqtt)
 * [chkr1011/MQTTnet](https://github.com/chkr1011/MQTTnet) See; [Chkr1011MQTTnet.ConsoleApp](https://github.com/jhalbrecht/XamarinFormsMqttSample/tree/master/Chkr1011MQTTnet.ConsoleApp) in my repository.
