@@ -10,9 +10,7 @@
   * [chkr1011/MQTTnet/wiki/Client](https://github.com/chkr1011/MQTTnet/wiki/Client) has some examples
 ### Samples
 [aws-samples/iot-dotnet-publisher-consumer](https://github.com/aws-samples/iot-dotnet-publisher-consumer)
-#### Notes
-* Create .pfx you will be prompted to create password `openssl pkcs12 -export -in consoleclient.crt -inkey consoleclient.key -out consoleclient.pfx -certfile ca.crt`
-* Convert .crt to .pem `openssl x509 -in mycert.crt -out mycert.pem -outform PEM`
+
 ## Servers
 * [test.mosquitto.org](test.mosquitto.org)
 * [iot.eclipse.org](iot.eclipse.org)
@@ -23,6 +21,9 @@
 
 [Generating a self-signed certificate using OpenSSL](https://www.ibm.com/support/knowledgecenter/en/SSWHYP_4.0.0/com.ibm.apimgmt.cmc.doc/task_apionprem_gernerate_self_signed_openSSL.html) from IBM
 
+#### Notes
+* Create .pfx you will be prompted to create password `openssl pkcs12 -export -in consoleclient.crt -inkey consoleclient.key -out consoleclient.pfx -certfile ca.crt`
+* Convert .crt to .pem `openssl x509 -in mycert.crt -out mycert.pem -outform PEM`
 ### openssl 
 
 * [The Most Common OpenSSL Commands](https://www.sslshopper.com/article-most-common-openssl-commands.html) from sslshopper
