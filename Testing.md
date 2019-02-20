@@ -24,6 +24,7 @@ For instance
 ### port 1883
 ``mosquitto_pub -h 192.168.1.222  -t xamtest -m "`date` Howdy It works!"``
 ### port 8883 TLS
+Using Let's encrypt. Let's encrypt can't be used to create a self signed certificate.
 
 I'm trying to get a uniform mosquitto_pub to work. Still researching. Meanwhile I've found that these work.
 
@@ -31,3 +32,8 @@ I'm trying to get a uniform mosquitto_pub to work. Still researching. Meanwhile 
 ``mosquitto_pub -h iot.eclipse.org -t xamtest -m "`date` hello again" -p 8883 --capath /etc/ssl/certs/``
 #### CentOS
 ``mosquitto_pub -h iot.eclipse.org -t xamtest -m "Date; `date` hello World" -p 8883 --cafile /etc/ssl/certs/ca-bundle.trust.crt``
+
+### Works on my machine
+With a self signed certificate.
+
+`mosquitto_pub -h redacted.org -p 8883 -t "xamtest" -m "`date` A message sent on port 8883" --cafile ./ca.crt --cert ./consoleclient.crt --key ./consoleclient.key `
