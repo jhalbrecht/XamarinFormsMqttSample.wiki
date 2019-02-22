@@ -1,0 +1,16 @@
+## Major, noteworthy or interesting points in the development of this app
+
+### February 22, 2019
+* #### Started this History page
+* #### Added new XamarinForms prism project MqttChatApp
+The MqttSample XamarinForms prism project was built with a pre release version of xamarinforms and other libraries. It was getting a bit messy with unused bits and pieces. I wanted to build the app on current stable release too.
+
+### February 21, 2019
+#### Blew of steam
+OMG! Tired, dejected, frustrated, confused -- I guess I just wanted a feeling of accomplishment and a break from the elusive answers to finishing this mqtt tls xamarinforms app.
+
+Wrote .net core console app to calculate the number of days since a GitHub repo create date. May be useful when searching for a "There, there" on social media.
+
+### January, 28 2019
+#### Began this project creating the github repository
+To learn how to TLS secure a XamarinForms app by creating this repository
