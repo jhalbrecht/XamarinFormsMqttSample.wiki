@@ -1,5 +1,8 @@
 ## Major, noteworthy or interesting points in the development of this app
 
+### February 26, 2019
+Made my first branch ever! :-) Created [XamarinMqtt](https://github.com/jhalbrecht/XamarinFormsMqttSample/tree/XamarinMqtt) branch to preserve changes I made to support [xamarin/mqtt](https://github.com/xamarin/mqtt)
+
 ### February 22, 2019
 * #### Started this History page
 * #### Added new XamarinForms prism project MqttChatApp
