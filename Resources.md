@@ -2,6 +2,8 @@
 ## Mqtt Overview
 ### Security
 * [MQTT Security Fundamentals](https://rodaw.me/2SgfNhu) From HiveMQ 
+* [OpenSSL Certificate Authority](https://jamielinux.com/docs/openssl-certificate-authority/) from jamielinux.com
+
 ## Clients
 * [mohaqeq fork of M2Mqtt](https://github.com/mohaqeq/paho.mqtt.m2mqtt) See [XamarinFormsMqttSample/MqttSample.Console/](https://github.com/jhalbrecht/XamarinFormsMqttSample/tree/master/MqttSample.Console) in this (my) repository
 * [M2MqttClientDotnetCore 1.0.1](https://www.nuget.org/packages/M2MqttClientDotnetCore/) Another M2Mqtt rooted project
