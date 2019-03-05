@@ -1,4 +1,8 @@
 ## Major, noteworthy or interesting points in the development of this app
+### March 5, 2019
+I learned how to do platform specific code and wired it up with Prism.   
+I tweeted;   
+.@CodeMillMatt Gave me  a link to "IPlatformInitializer in Prism For Xamarin Forms Version 7" https://rodaw.me/2EQAnNN I found PrismLibrary/Prism-Samples-Forms UsingPlatformSpecificServices https://rodaw.me/2EPRWxu So easy once you know how! Thanks Matt!
 
 ### February 26, 2019
 Made my first branch ever! :-) Created [XamarinMqtt](https://github.com/jhalbrecht/XamarinFormsMqttSample/tree/XamarinMqtt) branch to preserve changes I made to support [xamarin/mqtt](https://github.com/xamarin/mqtt)
