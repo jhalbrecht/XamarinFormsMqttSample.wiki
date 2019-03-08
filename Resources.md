@@ -6,6 +6,7 @@
 * [How to: Create Your Own Test Certificate](https://docs.microsoft.com/en-us/previous-versions/msp-n-p/ff699202(v=pandp.10)) Microsoft Docs
 
 ## Clients
+* [MqttClient Constructor (String, Int32, Boolean, MqttSslProtocols, RemoteCertificateValidationCallback, LocalCertificateSelectionCallback)](https://www.eclipse.org/paho/clients/dotnet/api/html/edd74122-b9d2-deaf-4905-06af5e03364c.htm) Investigate this for possible letsencrypt use.
 * [mohaqeq fork of M2Mqtt](https://github.com/mohaqeq/paho.mqtt.m2mqtt) See [XamarinFormsMqttSample/MqttSample.Console/](https://github.com/jhalbrecht/XamarinFormsMqttSample/tree/master/MqttSample.Console) in this (my) repository
 * [M2MqttClientDotnetCore 1.0.1](https://www.nuget.org/packages/M2MqttClientDotnetCore/) Another M2Mqtt rooted project
 * [xamarin/mqtt](https://github.com/xamarin/mqtt)
