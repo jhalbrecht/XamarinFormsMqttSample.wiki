@@ -1,17 +1,11 @@
 =XamarinForms Mqtt Sample=
 
-__TOC__
+
 
 ==Purpose==
-The purpose of this repository is to learn to properly secure mqtt connections to mqtt brokers with **real world** TLS implementations.
+The purpose of this repository is to learn to properly secure mqtt connections to mqtt brokers, typically mosquitto, with **real world** TLS implementations.
 
 There are or will be RSN demons of mosquitto_pub and MQTT.fx
-
-==[[ScreenShots|Screen Shots]]==
-
-==[[Resources|Resources]]==
-
-==[[Testing|Testing]]==
 
 
 
