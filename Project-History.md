@@ -1,4 +1,7 @@
 ## Major, noteworthy or interesting points in the development of this app
+### March 14, 2019
+I added two .py examples of pub / sub to mosquitto broker secured by letsencrypt certificate.
+
 ### March 5, 2019
 I learned how to do platform specific code and wired it up with Prism.   
 I tweeted;   
