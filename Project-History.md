@@ -1,4 +1,7 @@
 ## Major, noteworthy or interesting points in the development of this app
+### March 15, 2019
+Works on my machine! UWP and Android working with CA signed server certificate. Tested with iot.eclipse.org and my own letsencrypt secured mosquitto broker. (51ce85c861cd76a31ee9b854960dc4db0a5a667e)
+
 ### March 14, 2019
 I added two .py examples of pub / sub to mosquitto broker secured by letsencrypt certificate.
 
